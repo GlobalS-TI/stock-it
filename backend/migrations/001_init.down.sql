@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS purchase_order_items;
+DROP TABLE IF EXISTS purchase_orders;
+DROP TABLE IF EXISTS movements;
+DROP TABLE IF EXISTS products;
+DROP TABLE IF EXISTS suppliers;
+DROP TABLE IF EXISTS categories;
+DROP TYPE IF EXISTS movement_type;
+DROP TYPE IF EXISTS order_status;
+DROP FUNCTION IF EXISTS set_updated_at;
